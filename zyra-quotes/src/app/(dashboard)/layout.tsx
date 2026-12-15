@@ -13,6 +13,8 @@ export default async function DashboardLayout({ children }: { children: React.Re
         <strong>Zyra Quotes</strong>
         <Link href="/dashboard">Panel</Link>
         <Link href="/clientes">Clientes</Link>
+        <Link href="/productos">Productos</Link>
+        <Link href="/cotizaciones">Cotizaciones</Link>
       </nav>
       <main className="app-main">{children}</main>
     </div>

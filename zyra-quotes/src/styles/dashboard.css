@@ -32,3 +32,34 @@ th { color: #6b6b80; font-weight: 600; font-size: .8rem; text-transform: upperca
   .form-grid { grid-template-columns: 1fr; }
   .form-grid .span-2 { grid-column: auto; }
 }
+.form-grid label.check { flex-direction: row; align-items: center; gap: 8px; grid-column: span 2; }
+.form-grid label.check input { width: auto; }
+.page-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+.page-head h1 { margin: 0; }
+.btn-link { display: inline-block; padding: 9px 16px; border-radius: 8px; background: #5b5bd6; color: #fff; text-decoration: none; font-weight: 600; }
+.app-main td a { color: #5b5bd6; text-decoration: none; font-weight: 500; }
+
+.badge { display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: .78rem; font-weight: 600; background: #e9eaf3; color: #444; vertical-align: middle; }
+.badge-draft { background: #eceef5; color: #555; }
+.badge-sent, .badge-viewed { background: #e3ecff; color: #2a55c9; }
+.badge-accepted { background: #def5e5; color: #1f7a3a; }
+.badge-rejected { background: #fde8e8; color: #c62828; }
+.badge-expired { background: #fff1d6; color: #9a6200; }
+
+.plain-fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+.notice { background: #fff6dd; color: #7a5a00; padding: 10px 14px; border-radius: 8px; margin: 0 0 16px; }
+.section-title { margin: 22px 0 10px; font-size: 1.05rem; }
+.panel-form select { padding: 9px 11px; border: 1px solid #d5d7e0; border-radius: 8px; font: inherit; background: #fff; }
+.form-grid label select { width: 100%; }
+
+.items-table input { width: 100%; padding: 7px 9px; border: 1px solid #d5d7e0; border-radius: 6px; font: inherit; box-sizing: border-box; }
+.items-table td { vertical-align: top; }
+.items-table td:first-child { min-width: 220px; display: flex; flex-direction: column; gap: 6px; }
+.items-table td:nth-child(2) { width: 80px; }
+.items-table td:nth-child(3) { width: 130px; }
+.items-table td:nth-child(4), .items-table td:nth-child(5) { width: 80px; }
+.items-table .num { white-space: nowrap; text-align: right; font-weight: 600; }
+
+.totals { margin: 18px 0 18px auto; max-width: 320px; display: flex; flex-direction: column; gap: 6px; }
+.totals > div { display: flex; justify-content: space-between; font-size: .95rem; }
+.totals .grand { border-top: 2px solid #1c1c28; padding-top: 8px; font-size: 1.15rem; font-weight: 700; }
